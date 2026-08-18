@@ -1,0 +1,10 @@
+{
+  "name": "content-team",
+  "version": "0.1.0",
+  "description": "A 7-role AI content team (planner, researcher, hook finder, script writer, designer, analyzer, publisher) that turns a topic into a reviewable, publish-ready draft.",
+  "author": {
+    "name": "TODO — your name or handle"
+  },
+  "homepage": "TODO — repo URL once it's pushed",
+  "license": "MIT"
+}

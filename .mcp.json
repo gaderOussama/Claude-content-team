@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "trends": {
+      "url": "https://api.trendsmcp.ai/mcp",
+      "transport": "http",
+      "headers": {
+        "Authorization": "Bearer ${TRENDSMCP_API_KEY}"
+      }
+    },
+    "trend-pulse": {
+      "command": "uvx",
+      "args": ["--from", "trend-pulse[mcp]", "trend-pulse-server"]
+    },
+    "sociavault": {
+      "command": "sociavault-mcp",
+      "env": {
+        "SOCIAVAULT_API_KEY": "${SOCIAVAULT_API_KEY}"
+      }
+    }
+  }
+}
